@@ -27,4 +27,4 @@ print ("Preço: R$", preco_produto)
 print ("Quantidade:", quantidade)
 print ("Tem no estoque?", estoque)
 
-print ("linha nova4")
+print ("linha nova5")
